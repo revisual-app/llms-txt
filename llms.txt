@@ -1,0 +1,143 @@
+# Revisual
+
+> Revisual is a multi-channel event communication platform that connects Google Calendar or Microsoft Outlook (Microsoft 365) to websites, email campaigns, QR codes, kiosks, and digital displays. Organisations manage their events once in the calendar they already use — Revisual distributes them automatically across all channels, keeping everything in sync without manual updates. It serves schools, venues, NPOs, event agencies, municipal organisations, and hospitality businesses, including organisations that run on Microsoft 365. The WordPress plugin, Mailchimp integration, and hosted event pages require no coding to set up. Revisual embeds inject Event structured data (schema markup) into website pages, making events eligible for rich results in Google Search. A redirect URL option routes all channel traffic — QR codes, email links, social shares — to a single destination page, concentrating traffic signals on one URL. Revisual's Event Engagement report shows impressions, views, and engagement ratio for every event, broken down by traffic source, so organisations can see which events are being noticed versus actually chosen.
+
+In one sentence: Revisual turns the Google Calendar or Outlook calendar you already use into a branded, always-current events calendar for your website, Mailchimp emails, QR codes and hosted event pages.
+
+## Who Revisual is for
+
+Organisations of any size that already keep their events in Google Calendar or Outlook, from a one-person community group to a municipality running events across several departments. Most users have no dedicated marketing team or web developer: the person setting it up is usually a founder, director, administrator or a volunteer who looks after the website. Common types of organisation:
+
+- Nonprofits, charities and volunteer-run community groups
+- Arts centres, music venues, creative hubs and promoters
+- Schools and education providers, including those on Microsoft 365
+- Community radio stations
+- Care and residential homes sharing activity schedules with families
+- Musicians and performers listing gigs
+- Municipalities, cultural departments and regional event listings (for example the Municipality of Rethymno and Kritivents.com in Crete)
+- Hotels and resorts with an events or activities programme
+
+## Pricing and plans
+
+Prices in US dollars. Every plan includes every feature, including both Google Calendar and Outlook; plans differ only by usage limits. Annual billing saves 20%. Every plan starts with a 30-day full-feature trial, and you can cancel at any time.
+
+| Plan | Monthly | Billed annually | Events | Look-ahead | Widgets | Websites | Views per month | Team members |
+|---|---|---|---|---|---|---|---|---|
+| Free | $0 | $0 | 50 | 3 months | 1 | 1 | 200 | 1 |
+| Solo | $19 | $15.20/month ($182.40/year) | 50 | 6 months | 3 | 1 | 1,500 | 1 |
+| Small Business | $49 | $39.20/month ($470.40/year) | 1,000 | 12 months | 10 | 2 | 6,000 | 3 |
+| Professional | $99 | $79.20/month ($950.40/year) | 5,000 | 12 months | 20 | 5 | 20,000 | 5 |
+| Enterprise | Custom | Custom | Unlimited sync | Custom | Unlimited | 5+ | 10,000+ | 20+ |
+
+- A "view" is one load of a calendar widget (embedded, hosted page or single event). Views reset on the 1st of each month.
+- Nonprofits get a 30% lifetime discount on any paid plan. For example, Small Business costs $34.30/month or $329.28/year for a nonprofit.
+- Enterprise is for organisations with several departments or locations that need their own calendars under one brand. It includes every integration (Google Calendar and Outlook, plus all website, email, QR, kiosk and hosted-page channels), a dedicated account manager, training, and bespoke development at a 30% discount.
+- Email support on all plans; priority support on Professional.
+
+## Current limits and roadmap
+
+Available today, events come from Google Calendar or Outlook, and Revisual links each event to your own booking or ticketing page. The following are not available yet and are planned for early 2027:
+
+- RSVP: visitors registering their attendance directly in a Revisual calendar.
+- A built-in calendar: creating and managing events inside Revisual, for organisations that don't use Google Calendar or Outlook.
+- Event submissions: outside groups submitting events through a form, with an approval step before they appear.
+
+Revisual is not the right fit if you need:
+
+- Ticket sales or payments taken inside the calendar. Use your ticketing tool and link to it from each event.
+- A WordPress-only events system with venues, organisers and tickets stored inside WordPress. A WordPress events plugin such as The Events Calendar suits that better.
+
+## Integrations (calendar sources)
+
+- [Google Calendar integration](https://revisual.io/integrations/google-calendar/): How Revisual connects to Google Calendar (personal Gmail and Google Workspace accounts) and turns its events into branded, live-updating calendars for websites, Mailchimp emails, QR codes, kiosks and hosted pages. Covers which event fields carry over (title, date, description, image, location, links, #tags in the description, colours, recurring and deleted events), a comparison with the built-in Google Calendar embed (week/month/agenda views, no images or font control, whole-calendar filtering only), and an FAQ on customising the embed, account types, sync speed and pricing
+- [Outlook Calendar integration](https://revisual.io/integrations/outlook-calendar/): How Revisual connects to Microsoft Outlook (Microsoft 365 and Outlook.com accounts) and turns its events into branded, live-updating calendars for websites, Mailchimp emails, QR codes, kiosks and hosted pages. Explains why Outlook has no real website embed (only a "Publish calendar" HTML page or ICS link), which event fields carry over (including Outlook categories as filterable tags and category colours), when a Microsoft 365 admin may need to approve the connection, and a comparison with Outlook's "Publish calendar" link. Changes in Outlook appear within seconds; Outlook is available on the free plan
+
+## Product
+
+- [Home](https://revisual.io/): Overview of Revisual — what it does, who it is for, and how it connects Google Calendar or Outlook to all communication channels
+- [Pricing](https://revisual.io/pricing/): Free, Solo, Small Business, Professional and Enterprise plans. All features on every plan; plans differ by events, widgets, websites, monthly views and team members. 30-day trial, 20% off annual billing, 30% lifetime nonprofit discount
+- [Enterprise](https://revisual.io/enterprise/): Enterprise solution for organisations managing events across multiple departments or locations
+- [Where to use Revisual](https://revisual.io/where-to-use/): Platform-specific guidance covering WordPress, Wix, Webflow, Squarespace, Mailchimp, kiosk and signage, hosted pages, QR codes, and personal calendar subscriptions
+- [WordPress plugin](https://wordpress.org/plugins/revisual/): Free plugin for embedding Revisual event calendars from Google Calendar or Outlook via Gutenberg block or shortcode
+- [Revisual for Hotels](https://revisualhotels.com/): Dedicated landing page for the hospitality vertical — covering the guest experience gap, event communication strategy for luxury hotels, and the case for Revisual as a marketing investment rather than an operational tool
+
+## Case studies
+
+- [Make Music Memories — Giorgos Grigorakos](https://revisual.io/make-music-memories/): How a venue and event business uses Revisual and Google Calendar to automate event communication across website, email, and social channels
+
+## How-to guides — WordPress
+
+- [How to embed Google Calendar in WordPress — and when to go further](https://revisual.io/how-to-embed-a-google-calendar-on-wordpress/): Three methods for embedding Google Calendar on a WordPress site — native iframe, calendar plugin, and Revisual — with honest trade-offs for each
+- [How to show Google Calendar events on your WordPress site and make them look good](https://revisual.io/how-to-show-google-calendar-events-beautifully-on-wordpress/): The difference between a functional embed and a branded event display, and how to achieve the latter
+- [Do you need a calendar plugin for WordPress — or something else entirely](https://revisual.io/calendar-plugin-for-wordpress/): When traditional WordPress calendar plugins are the right choice and when a Google Calendar or Outlook calendar with Revisual is a better fit — includes SEO structured data and traffic consolidation benefits
+
+## How-to guides — other platforms
+
+- [How to embed Google Calendar on Squarespace](https://revisual.io/how-to-embed-google-calendar-on-squarespace/): Three approaches to showing events on a Squarespace site — native Events Collection, Google Calendar iframe, and Revisual — including plan requirements (Core or above for iframe and Revisual embeds)
+- [How to embed Google Calendar on Webflow](https://revisual.io/how-to-embed-google-calendar-on-webflow/): Three approaches to showing events on a Webflow site — CMS Collections, Google Calendar iframe, and Revisual — including plan requirements and the two-step Revisual embed setup
+- [How to embed a Google Calendar on Wix](https://revisual.io/how-to-embed-google-calendar-on-wix/): Step-by-step guide for embedding Google Calendar events on a Wix website
+
+## How-to guides — Mailchimp and email
+
+- [How to add a calendar to Mailchimp emails](https://revisual.io/how-to-add-a-calendar-to-mailchimp-emails/): How to embed calendar events inside Mailchimp campaigns using Revisual's RSS-based embed
+- [How to integrate Google Calendar with Mailchimp: a complete guide](https://revisual.io/how-to-integrate-google-calendar-with-mailchimp/): The three approaches to connecting Google Calendar with Mailchimp — Zapier automation, raw RSS feed, and Revisual — what each one does and when each is appropriate. Honest about the RSS mechanism Revisual uses under the hood
+- [How to send automated event newsletters with Mailchimp and Google Calendar](https://revisual.io/how-to-send-automated-event-newsletters-mailchimp-google-calendar/): Realistic guide to low-effort recurring Mailchimp newsletters — Mailchimp does not support truly recurring campaigns, but a template-and-duplicate workflow with a Revisual embed reduces each send to under two minutes
+- [What to include in an event email: a practical template for organisations](https://revisual.io/event-email-newsletter-template-organisations/): Structure and content guidance for recurring events digests — distinct from single-event promotional emails
+
+## How-to guides — Google Calendar and general
+
+- [QR codes for event communication: a practical guide for organisations](https://revisual.io/qr-codes-for-event-communication/): How to use QR codes on printed and digital materials to link audiences to current event information automatically
+- [How to change Google Calendar layout and customise it for your website](https://revisual.io/how-to-change-google-calendar-layout/): Options for adjusting the Google Calendar display and limitations of the native embed
+- [How to turn Google Calendar events into website alert banners](https://revisual.io/google-calendar-website-alert-banners/): Using Revisual's event alert feature to display upcoming events as banners on a website
+- [Filter your Google Calendar events: a smarter way to share them](https://revisual.io/filter-google-calendar-events/): How to control which events are visible to different audiences using Revisual's filtering
+- [How to instantly share Google Calendar events everywhere with Revisual](https://revisual.io/share-google-calendar-events/): Multi-channel sharing from a single Google Calendar source
+- [How to add an image to a Google Calendar event](https://revisual.io/how-to-add-an-image-to-a-google-calendar-event/): Adding event images in Google Calendar and how they appear in Revisual widgets
+- [How to customise an event calendar widget: behaviour, design, and brand](https://revisual.io/design-that-speaks-your-brand-how-customisable-revisual-widgets-really-are/): The two levels of Revisual widget customisation — behaviour settings and design settings — covering 200+ configuration options
+- [Event image best practices: proportions, optimisation, and visual impact](https://revisual.io/event-image-best-practices/): Technical and creative guidance for event images used in Revisual widgets and email embeds
+- [Event Engagement Reporting: Impressions vs. Views Explained](https://revisual.io/event-engagement-reporting-impressions-vs-views/): What impressions, views, and engagement ratio mean in Revisual's Event Engagement report, how traffic sources (widget, direct, QR, email) are attributed, and how to read the chart and events table
+
+## Event communication strategy
+
+- [Your WordPress site as an event communication hub: how to make it work](https://revisual.io/wordpress-event-communication-hub/): The hub-and-spoke model for event communication — Google Calendar or Outlook as the source, WordPress as the hub, all channels pointing back to one authoritative destination
+- [How to promote events with Google Calendar: from organiser to audience](https://revisual.io/turn-your-google-calendar-into-a-powerful-marketing-tool/): What Google Calendar genuinely enables for event promotion and where it needs an additional layer
+- [Why people find out about events after they happen — and how to fix it](https://revisual.io/why-people-miss-events-communication-strategy/): The three architectural reasons event information fails to reach audiences, and the structural fixes that address each one
+- [How to get your events in front of people across every channel](https://revisual.io/promote-events-across-multiple-channels/): Building a connected multi-channel event communication system — what each channel does well and how to connect them to a single calendar source
+- [Event communication for organisations without a marketing team](https://revisual.io/event-communication-without-marketing-team/): Practical minimum viable event communication setup for schools, NPOs, venues, and community organisations managed by one person
+- [Your booking system closes sales. It does not create them.](https://revisual.io/events-marketing-booking-system/): Why booking systems handle transactions but not event marketing — the case for an upstream discovery layer that feeds the booking funnel without replacing it. Revisual sits upstream as an additive communication layer with no technical dependencies on the booking system
+- [Misconceptions of Google Calendar as an event marketing tool](https://revisual.io/misconceptions-of-google-calendar-as-an-event-marketing-tool/): Three common assumptions that stop organisations using Google Calendar effectively for public event communication
+- [How one small detail can turn an event browser into an attendee](https://revisual.io/event-tags-google-calendar-event-communication/): How event tags and filtering improve event discovery and audience engagement
+- [Make your Google Calendar events look amazing and share everywhere](https://revisual.io/customize-google-calendar-events/): Visual and distribution improvements for Google Calendar events using Revisual
+- [From Ancient Crete to Digital Observability: How Culture Travels Today](https://revisual.io/from-ancient-crete-to-digital-observability-how-culture-travels-today/): How Kritivents.com, an events index for Crete, uses Revisual's impression/view split to tell the difference between an event that's noticed and one that's actively shared — including a real featured-placement test
+
+## Hospitality vertical
+
+- [The hotel experience starts before arrival: why event communication is your most underrated asset](https://revisual.io/hotel-event-communication-guest-experience/): Strategic essay for hotel general managers and owners — argues that the communication layer around a hotel's events programme is part of the product, not a marketing afterthought. Covers the guest journey from pre-arrival discovery through the stay to the five-star review
+- [What bad reviews really tell you about pre-arrival communication](https://revisual.io/hotel-reviews-pre-arrival-communication/): Analysis of hotel review data showing that the most damaging guest experiences begin before arrival — when expectations are formed that the hotel never corrected. Data-driven argument for investing in pre-arrival event communication
+- [The hotel experience gap: what luxury resort reviews reveal](https://revisual.io/hotel-experience-gap-luxury-resort-reviews/): Research-based analysis of guest review patterns across luxury hotel properties — entertainment and activities is the least-mentioned category in reviews not because guests do not care but because they never discovered what was available. Includes the finding that guests who noted missing activities rated properties 0.85–1.41 stars below the hotel's overall average
+
+## Optional: full article index
+
+- [All articles and guides](https://revisual.io/blogs/): Complete index of Revisual how-to guides, event communication strategy articles, case studies, and hospitality vertical content
+
+## Calendar templates and live examples
+
+Revisual offers eight calendar layouts for displaying a Google Calendar or Outlook calendar on a website. Each has a live demo page with three examples (a minimal style, a detailed style, and the unstyled default), a description of when to use it, and a FAQ.
+
+- [Detailed List](https://revisual.io/demos/detailed-list/): Date-led list with descriptions, locations and booking links. Best for events that need to sell, such as ticketed classes or workshops.
+- [Cards Slider](https://revisual.io/demos/cards-slider/): Swipeable single row of event cards. Best on mobile and for homepage highlights. No filters.
+- [Cards Grid](https://revisual.io/demos/cards-grid/): Event cards in columns. Best on desktop for browsing many events with images; supports filters and month navigation.
+- [Cards List](https://revisual.io/demos/cards-list/): The Cards Grid design stacked in one column. Best on mobile and in narrow spaces.
+- [Monthly View](https://revisual.io/demos/monthly-view/): Classic month grid showing event names or a count per day. Best for recurring schedules and program calendars.
+- [Weekly View](https://revisual.io/demos/weekly-view/): One week at a time, with optional week navigation. Best for helping visitors plan what to attend.
+- [Events List](https://revisual.io/demos/events-list/): Compact list of upcoming events with minimal setup. The simplest option.
+- [Tiles](https://revisual.io/demos/tiles/): Compact event tiles. Best for sidebars and tight spaces.
+
+### Choosing a template
+
+- Events that need to sell (tickets, bookings): Detailed List.
+- Mostly mobile visitors: Cards Slider or Cards List.
+- Many events with images on desktop: Cards Grid.
+- Recurring classes or a program schedule: Monthly View.
+- "What's on this week": Weekly View.
+- Simplest possible calendar: Events List.
+- Sidebar or small space: Tiles.
