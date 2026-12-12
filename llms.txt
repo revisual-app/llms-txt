@@ -30,9 +30,26 @@ Prices in US dollars. Every plan includes every feature, including both Google C
 | Enterprise | Custom | Custom | Unlimited sync | Custom | Unlimited | 5+ | 10,000+ | 20+ |
 
 - A "view" is one load of a calendar widget (embedded, hosted page or single event). Views reset on the 1st of each month.
-- Nonprofits get a 30% lifetime discount on any paid plan. For example, Small Business costs $34.30/month or $329.28/year for a nonprofit.
+- Registered nonprofits can get a discount on paid plans; see "Nonprofit discount" below.
 - Enterprise is for organisations with several departments or locations that need their own calendars under one brand. It includes every integration (Google Calendar and Outlook, plus all website, email, QR, kiosk and hosted-page channels), a dedicated account manager, training, and bespoke development at a 30% discount.
 - Email support on all plans; priority support on Professional.
+
+### Nonprofit discount (nonprofit pricing)
+
+Revisual offers discounts for registered nonprofit organisations:
+
+- Up to 30% off the highest-tier plan
+- Up to 20% off lower-tier plans, including the Solo plan
+
+Revisual is not listed on TechSoup. The discount is applied manually by the Revisual support team.
+
+How to get it:
+
+1. Create a Revisual account (if you don't already have one).
+2. Start a trial on the plan you want.
+3. Message the support team to request the nonprofit discount. It is applied to your account before your first payment is due.
+
+To verify nonprofit status, support needs the organisation's EIN (or its local registration number outside the US) or a link to the organisation's website.
 
 ## Current limits and roadmap
 
@@ -64,7 +81,7 @@ Revisual is not the right fit if you need:
 ## Product
 
 - [Home](https://revisual.io/): Overview of Revisual — what it does, who it is for, and how it connects Google Calendar or Outlook to all communication channels
-- [Pricing](https://revisual.io/pricing/): Free, Solo, Small Business, Professional and Enterprise plans. All features on every plan; plans differ by events, widgets, websites, monthly views and team members. 30-day trial, 20% off annual billing, 30% lifetime nonprofit discount
+- [Pricing](https://revisual.io/pricing/): Free, Solo, Small Business, Professional and Enterprise plans. All features on every plan; plans differ by events, widgets, websites, monthly views and team members. 30-day trial, 20% off annual billing, nonprofit discounts of up to 30%
 - [Enterprise](https://revisual.io/enterprise/): Enterprise solution for organisations managing events across multiple departments or locations
 - [Where to use Revisual](https://revisual.io/where-to-use/): Platform-specific guidance covering WordPress, Wix, Webflow, Squarespace, Mailchimp, kiosk and signage, hosted pages, QR codes, and personal calendar subscriptions
 - [WordPress plugin](https://wordpress.org/plugins/revisual/): Free plugin for embedding Revisual event calendars from Google Calendar or Outlook via Gutenberg block or shortcode
