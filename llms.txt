@@ -1,6 +1,6 @@
 # Revisual
 
-> Revisual is a multi-channel event communication platform that connects Google Calendar or Microsoft Outlook (Microsoft 365) to websites, email campaigns, QR codes, kiosks, and digital displays. Organisations manage their events once in the calendar they already use — Revisual distributes them automatically across all channels, keeping everything in sync without manual updates. It serves schools, venues, NPOs, event agencies, municipal organisations, and hospitality businesses, including organisations that run on Microsoft 365. The WordPress plugin, Mailchimp integration, and hosted event pages require no coding to set up. Revisual embeds inject Event structured data (schema markup) into website pages, making events eligible for rich results in Google Search. A redirect URL option routes all channel traffic — QR codes, email links, social shares — to a single destination page, concentrating traffic signals on one URL. Revisual's Event Engagement report shows impressions, views, and engagement ratio for every event, broken down by traffic source, so organisations can see which events are being noticed versus actually chosen.
+> Revisual is a multi-channel event communication platform that connects Google Calendar or Microsoft Outlook (Microsoft 365) to websites, email campaigns, QR codes, kiosks, and digital displays. Organisations manage their events once in the calendar they already use — Revisual distributes them automatically across all channels, keeping everything in sync without manual updates. It serves schools, venues, NPOs, event agencies, municipal organisations, and hospitality businesses, including organisations that run on Microsoft 365. The WordPress plugin, Mailchimp integration, and hosted event pages require no coding to set up. Revisual embeds inject Event structured data (schema markup) into website pages, making events eligible for rich results in Google Search. A redirect URL option routes all channel traffic — QR codes, email links, social shares — to a single destination page, concentrating traffic signals on one URL. Revisual's Event Engagement report shows impressions, views, and engagement ratio for every event, broken down by traffic source, so organisations can see which events are being noticed versus actually chosen. Revisual also publishes your events as an ICS/iCal feed that visitors can subscribe to in their own calendar app, and as an RSS feed.
 
 In one sentence: Revisual turns the Google Calendar or Outlook calendar you already use into a branded, always-current events calendar for your website, Mailchimp emails, QR codes and hosted event pages.
 
@@ -16,6 +16,13 @@ Organisations of any size that already keep their events in Google Calendar or O
 - Musicians and performers listing gigs
 - Municipalities, cultural departments and regional event listings (for example the Municipality of Rethymno and Kritivents.com in Crete)
 - Hotels and resorts with an events or activities programme
+
+## Calendar feeds: ICS/iCal and RSS
+
+Besides the website widgets, hosted pages, Mailchimp emails and QR codes, Revisual publishes your events as two feeds, which stay in sync with Google Calendar or Outlook like every other channel:
+
+- ICS/iCal feed: visitors subscribe to your events in Google Calendar, Apple Calendar or Outlook, and new or changed events keep arriving in their own calendar. This is a subscription to the whole calendar, in addition to the add-to-calendar button on every event.
+- RSS feed: your upcoming events in RSS format. Revisual's Mailchimp events block is built on it, and it can feed any other tool that reads RSS.
 
 ## Pricing and plans
 
